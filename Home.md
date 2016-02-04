@@ -1,3 +1,11 @@
 #Welcome to the godzila wiki!
 
-This something bigger, but for that first we need work from the scratch, then we begin whit some tiny ideas and with hard work, motivation and a lot of love meke it grow :+1: 
+This is something bigger, but for that first work, we will work from the scratch, then we begin whit some tiny ideas and with hard work, motivation and a lot of love make it grow :+1: 
+
+The idea is to help people with low vision, the path of action is highly documented in the main document located at Documentation folder, but here we try to explain the general idea and in short words is: join the coputer vision capabilities of facial, movement, and object recognition to detect gaze direction and based on try to predict where is focusing gaze, then send coordinates to magnification application built over operative system libraries, right now our target are computers using Microsoft Windows operative system, but the main idea is to create multi-plataform applications.
+By the way,it is the main idea, before here is only question time to have something functional, at present day both main modules are working with the basic characteristics, but aren't connected, 
+
+
+Se trata de algo más grande, pero para que la primera obra de la necesidad de cero, entonces comenzamos la pizca algunas ideas pequeñas y con mucho trabajo, motivación y mucho amor meke crecer: 1:
+La idea es ayudar a las personas con baja visión, el camino de la acción está muy documentado en el documento principal se encuentra en la carpeta de documentación, pero aquí se trata de explicar la idea general y en pocas palabras es: unir las capacidades de visión por ordenador de faciales, movimientos y reconocimiento de objetos para detectar dirección de la mirada y se basa en tratar de predecir dónde se está centrando la mirada, y luego enviar las coordenadas al magnificador construido sobre las librerías del sistema operativo, en este momento nuestro objetivo son los ordenadores que utilizan el sistema operativo Microsoft Windows, pero la idea principal es crear aplicaciones multi-plataforma.
+Por cierto, no es la idea principal, antes de que aquí es único momento en cuestion de tener algo funcional, en nuestros días, tanto principales módulos están trabajando con las características básicas, pero no están conectados,
